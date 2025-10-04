@@ -1,0 +1,108 @@
+/*
+    *{ --> é usado como configuração geral no inicio do html
+*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+html{
+    /* funções para uma rolagem-navegaçao mais suave com o mouse*/
+    scroll-behavior: smooth;
+}
+
+/* root = raiz --> colocar variavel direto na raiz raiz  */
+:root{  
+    --primaria: #0a203b;
+    --secundaria: #e3dee4;
+    --escuro: #000000;
+    --cinza-escuro: #4b4848;
+    --vidro: #5c53531c;
+}
+
+body{
+    background-color: var(--primaria);
+    color: var(--secundaria);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navegacao{
+    position: fixed;
+    top: 0;
+    background-color: var(--vidro);
+    width: 100%;
+    padding: 1.5 rem;
+    z-index: 100%;
+}
+
+.navegacao-lista{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    margin: 20px;
+    gap: 3rem;
+}
+
+.navegacao-paginas{
+    position: relative;
+    color: var(--secundaria);
+    text-decoration: none;
+    font-weight: 500px;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.navegacao-paginas::after{
+    content: '';
+    height: 2px;
+    width: 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: var(--secundaria);
+    transition: width .5s ease;
+}
+
+.navegacao-paginas:hover::after{
+    width: 100%;
+}
+
+.perfil-secao{
+    min-height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 0 8px 8px -4px lightblue;
+      
+}
+
+.perfil-fotos{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+
+.perfil-titulo{
+    background-color: #000000;
+    padding: 10px 10px 0px 10px;
+    margin: 10px 10px 0px 10px;
+}
+
+.perfil-paragrafo{
+    background-color: #000000;
+    padding: 10px 10px 10px 10px;
+    margin: 0px 10px 10px 10px;
+}
+
+.secao-sobre{
+    flex-direction: column;
+    text-align: center;
+    padding: 0 20px;
+}
+.sobre-titulo{
+    
+}
